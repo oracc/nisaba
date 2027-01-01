@@ -287,7 +287,7 @@
         "ts-loader": "^9.6.2",
         "typescript": "^5.9.3",
         "vscode-oniguruma": "^2.0.1",
-        "vscode-textmate": "^9.3.2",
+        "vscode-textmate": "^9.4.1",
         "webpack": "^5.113.0",
         "webpack-cli": "^7.3.1"
     },

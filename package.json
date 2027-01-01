@@ -278,7 +278,7 @@
         "@types/xml2js": "^0.4.8",
         "@typescript-eslint/eslint-plugin": "^8.72.1",
         "@typescript-eslint/parser": "^8.79.0",
-        "@vscode/test-electron": "^3.1.0",
+        "@vscode/test-electron": "^4.0.0",
         "eslint": "^10.16.0",
         "glob": "^15.0.14",
         "globals": "^17.14.0",

@@ -284,7 +284,7 @@
         "globals": "^17.14.0",
         "mocha": "^12.0.3",
         "tmp": "^0.2.7",
-        "ts-loader": "^9.6.2",
+        "ts-loader": "^10.0.1",
         "typescript": "^5.9.3",
         "vscode-oniguruma": "^2.0.1",
         "vscode-textmate": "^9.3.2",
